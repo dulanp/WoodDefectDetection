@@ -1,0 +1,29 @@
+# Claude Code
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.venv-1/
+
+# Model weights and training runs
+runs/
+*.pt
+*.onnx
+
+# Dataset (large binary files — download separately)
+data/
+*.tar.xz
+*.zip
+
+# Streamlit
+.streamlit/
+
+# Detection output images
+*_result.png
+
+# OS
+.DS_Store
+Thumbs.db
